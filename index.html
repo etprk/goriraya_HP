@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚨【閲覧注意】極限精神修練場・激盛らーめん ゴリラ屋 地獄の公式（仮）WEB🚨</title>
+    <style>
+        @keyframes flash-bg {
+            0% { background-color: #00ff00; }
+            50% { background-color: #ff00ff; }
+            100% { background-color: #00ff00; }
+        }
+        @keyframes text-shake {
+            0% { transform: translate(0, 0) rotate(0deg); }
+            20% { transform: translate(-3px, 2px) rotate(-1deg); }
+            40% { transform: translate(3px, -1px) rotate(1deg); }
+            60% { transform: translate(-2px, -2px) rotate(0deg); }
+            80% { transform: translate(2px, 1px) rotate(1deg); }
+            100% { transform: translate(0, 0) rotate(0deg); }
+        }
+        @keyframes marquee {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+
+        *, *::before, *::after { box-sizing: border-box; }
+        
+        body {
+            background-color: #000000;
+            color: #ffff00;
+            font-family: 'HG創英角ﾎﾟｯﾌﾟ体', 'Comic Sans MS', 'Impact', sans-serif;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            border: 20px solid #ff0000;
+        }
+
+        .psychedelic-banner {
+            animation: flash-bg 0.2s infinite;
+            color: #000000;
+            text-align: center;
+            padding: 20px;
+            font-size: 2.5rem;
+            font-weight: bold;
+            border-bottom: 10px dashed #ffff00;
+            text-shadow: 3px 3px 0px #ffffff;
+        }
+
+        .marquee-container {
+            background: #ff0000;
+            color: #ffffff;
+            white-space: nowrap;
+            overflow: hidden;
+            padding: 10px 0;
+            font-size: 1.5rem;
+            font-weight: bold;
+            border-bottom: 5px solid #00ffff;
+        }
+        .marquee-text {
+            display: inline-block;
+            animation: marquee 15s linear infinite;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .hero-section {
+            background: linear-gradient(45deg, #ff0000, #0000ff);
+            padding: 40px;
+            text-align: center;
+            border: 8px ridge #00ff00;
+            transform: rotate(-1deg);
+            margin-bottom: 50px;
+        }
+        .hero-title {
+            font-size: 3.5rem;
+            color: #ffffff;
+            text-shadow: 5px 5px #000000, -5px -5px #ff00ff;
+            margin: 0;
+            animation: text-shake 0.3s infinite;
+        }
+        .hero-sub {
+            font-size: 1.8rem;
+            color: #ffff00;
+            background: #000000;
+            display: inline-block;
+            padding: 10px 20px;
+            margin-top: 20px;
+            border: 3px dotted #ff0000;
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            background: #ffff00;
+            color: #000000;
+            padding: 15px;
+            text-align: center;
+            transform: skewX(-10deg);
+            border-left: 15px solid #ff00ff;
+            margin-top: 40px;
+        }
+
+        .grid-chaos {
+            display: block;
+        }
+
+        .card-bad {
+            background: #111111;
+            border: 6px double #ff0000;
+            padding: 25px;
+            margin-bottom: 30px;
+            position: relative;
+            box-shadow: 10px 10px 0px #ff00ff;
+        }
+        .card-bad::before {
+            content: "💀悪評・絶望のペインポイント💀";
+            position: absolute;
+            top: -15px;
+            left: 20px;
+            background: #ff0000;
+            color: #ffffff;
+            padding: 3px 10px;
+            font-size: 1rem;
+            font-weight: bold;
+        }
+
+        .rating-box {
+            background: #ff0000;
+            color: #ffffff;
+            font-size: 3rem;
+            font-weight: bold;
+            text-align: center;
+            padding: 20px;
+            margin: 20px 0;
+            border: 5px dashed #ffff00;
+            animation: text-shake 0.5s infinite;
+        }
+
+        .voice-heavy {
+            color: #ff00ff;
+            font-size: 1.3rem;
+            font-weight: bold;
+            background: #000000;
+            padding: 15px;
+            border-left: 5px solid #ff0000;
+            margin-bottom: 15px;
+        }
+
+        .reason-heavy {
+            color: #00ffff;
+            font-size: 1.1rem;
+            background: #222222;
+            padding: 15px;
+            border: 2px dashed #00ff00;
+        }
+        .reason-heavy strong {
+            color: #ff0000;
+            font-size: 1.3rem;
+            background: #ffff00;
+            padding: 2px 5px;
+        }
+
+        /* トラブルQ&Aセクション */
+        .qa-box {
+            background: #000066;
+            border: 8px dashed #ffff00;
+            padding: 30px;
+            margin-top: 40px;
+        }
+        .qa-item {
+            border-bottom: 4px radial-gradient(#ff0000, #000000);
+            margin-bottom: 25px;
+            padding-bottom: 25px;
+        }
+        .qa-q {
+            color: #ffff00;
+            font-size: 1.4rem;
+            font-weight: bold;
+            background: #ff0000;
+            padding: 10px;
+            margin: 0 0 15px 0;
+            border-radius: 5px;
+        }
+        .qa-a {
+            color: #ffffff;
+            font-size: 1.15rem;
+            background: #000000;
+            padding: 15px;
+            border-left: 8px solid #00ff00;
+            line-height: 1.7;
+        }
+        .qa-a text-danger {
+            color: #ff0000;
+            font-weight: bold;
+            font-size: 1.3rem;
+            text-decoration: underline;
+        }
+
+        /* 恐怖の質量テーブル */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            background: #000000;
+            color: #ffffff;
+            border: 5px solid #ff00ff;
+        }
+        th, td {
+            border: 3px solid #ff0000;
+            padding: 15px;
+            text-align: left;
+            font-size: 1.1rem;
+        }
+        th {
+            background: #ff00ff;
+            color: #000000;
+            font-size: 1.3rem;
+            text-align: center;
+        }
+        tr:nth-child(even) {
+            background: #111111;
+        }
+        .highlight-death {
+            background: #ff0000 !important;
+            color: #ffff00 !important;
+            font-weight: bold;
+            font-size: 1.4rem;
+            animation: text-shake 0.1s infinite;
+        }
+
+        .footer {
+            background: #ff0000;
+            color: #ffffff;
+            text-align: center;
+            padding: 50px 20px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-top: 50px;
+            border-top: 10px double #ffff00;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="psychedelic-banner">
+        ⚠️ 警告：心臓の弱い方は直ちにブラウザを閉じてください！ ⚠️
+    </div>
+
+    <div class="marquee-container">
+        <div class="marquee-text">
+            🚨 Googleマイビジネス驚異の評価「1.5点」の伝説を完全再現！！ 🚨 衣服のタバコ臭は即時排除！！ 🚨 白線に対して完全平行に駐車せよ！！ 🚨 呪われしボロ引き戸をガチャガチャ無理に開けるな！！ 🚨 私語厳禁・スマホ動画厳禁の黙食デスゲームへようこそ！！
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- ヒーローセクション -->
+        <div class="hero-section">
+            <h1 class="hero-title">激盛らーめん ゴリラ屋</h1>
+            <p class="hero-sub">〜五感で喰らう、至高のワシワシ麺。さもなくば即・退店〜</p>
+        </div>
+
+        <div class="rating-box">
+            伝説の低評価レビュー：★1.5 の深淵へようこそ
+        </div>
+
+        <p style="font-size:1.3rem; color:#fff; background:#222; padding:20px; border:2px solid #ff0000; text-align:center;">
+            当店は、京都の名店「池田屋」の超絶遺伝子を福井に持ち込んだパイオニアである！しかし、その圧倒的クオリティと引き換えに、初心者狩りと評される「超・弩級の厳格ルール」によってネット上では大炎上！数多のライト層を恐怖のどん底に叩き落とした、怨念の歴史を余すことなく開示する！！
+        </p>
+
+        <!-- 悪評と合理性の狂気セクション -->
+        <h2>🚨 ネットを震撼させた苛烈なる悪評と「店主の狂気の合理性」</h2>
+        
+        <div class="grid-chaos">
+            <!-- 駐車場 -->
+            <div class="card-bad" style="transform: rotate(0.5deg);">
+                <div class="voice-heavy">
+                    【最悪の口コミ】「駐車角度にミリ単位で難癖をつけられた！」「他施設に止めたら怒髪天の勢いで入店拒否！」「他県ナンバーはお断りだと！？差別だ！」
+                </div>
+                <div class="reason-heavy">
+                    ☠️ <strong>店主の言い分：</strong><br>
+                    すべては「地域社会との共存および防衛」のためだ！正面の激狭スペース（4台分など）に、白線から1ミリでもハミ出して斜めに止める無能がいると、他車が止められずロット運用が崩壊する！近隣施設への無断駐車は法的トラブルを招く！トラブルの火種になりかねない要素（一部エリアの他県ナンバー等）を徹底排除して地域密着型営業を死守するための、絶対防衛結界である！！
+                </div>
+            </div>
+
+            <!-- 注文と残食 -->
+            <div class="card-bad" style="transform: rotate(-0.5deg);">
+                <div class="voice-heavy">
+                    【恐怖の口コミ】「ヤサイマシを頼んだら『本当に食えるんかあ！？』と怒号のような確認！」「食べきれずに残したら、公開処刑レベルの叱責とプレッシャーでゲロ吐きそう！」
+                </div>
+                <div class="reason-heavy">
+                    ☠️ <strong>店主の言い分：</strong><br>
+                    「食材の尊厳」と「ロット遅延の防止」の絶対死守だ！命を削って仕込んだブタと極太麺を、ただの見栄やSNS映え目的で「残す」など万死に値する！過剰注文でギブアップして席を占領する行為は、同時調理（ロット）の回転を完全に破壊するテロ行為である！初心者は四の五の言わずに「小（180g）」を食え！！！
+                </div>
+            </div>
+
+            <!-- 店内行動制限 -->
+            <div class="card-bad" style="transform: rotate(1deg);">
+                <div class="voice-heavy">
+                    【絶望の口コミ】「友達と少し話しただけで睨まれ、喋るなと注意された」「スマホで動画を見ながら食べてたら怒られた」「タバコ臭いという理由だけで中に入れず追い出された！」
+                </div>
+                <div class="reason-heavy">
+                    ☠️ <strong>店主の言い分：</strong><br>
+                    ここはラーメンを五感で味わう修練場だ！会話やスマホ操作による食事ペースの低下は、麺の伸びを招くだけでなく、外で行列を作って待つ次のお客様への冒涜である！さらに、当店の強力粉の圧倒的な小麦の風味、および繊細な豚の旨味を完全に味わってもらうため、衣服や髪に「タバコの悪臭」を纏った害悪客は、全席禁煙環境の味覚・嗅覚保護の観点から一歩たりとも入店を許さない！！
+                </div>
+            </div>
+        </div>
+
+        <!-- 恐怖のトラブルQ&A -->
+        <h2>問答無用のトラブルシューティング！狂気の質問箱（Q&A）</h2>
+        <div class="qa-box">
+            <div class="qa-item">
+                <p class="qa-q">Q. 近くのコンビニの駐車場が空いていたので、そこに車を止めて歩いて行ってもいいですか？</p>
+                <div class="qa-a">
+                    <span style="color:#ff0000; font-weight:bold; font-size:1.4rem;">A. 絶対にやめろ。一瞬で看破されます。</span><br>
+                    近隣店舗からのクレーム防止レーダーが常時作動しています。無断駐車が発覚した時点で、入店を拒否されるだけでなく、まるで地球上から存在を抹消されるかのような怒声と共に追放されます。ラーメンを食べる前に、社会的に抹殺されたくなければ、指定の正面駐車場（4台分）に、えちぜん鉄道の線路に沿って白線と<span style="color:#ffff00; background:#ff0000; padding:2px;">「完全に平行に」</span>縦列駐車してください。
+                </div>
+            </div>
+
+            <div class="qa-item">
+                <p class="qa-q">Q. 開店前（11:30前）に到着しました。準備中のようですが、鍵のかかった引き戸をガチャガチャ開けて確認してもいいですか？</p>
+                <div class="qa-a">
+                    <span style="color:#ff0000; font-weight:bold; font-size:1.4rem;">A. ドアを破壊する気か！？即座に出禁です。</span><br>
+                    当店の入り口の引き戸は、建て付けが極めて繊細かつ脆弱（ボロい）仕様となっております。開店準備中に無理やりこじ開けようとする物理的攻撃を加えた瞬間、設備の保全および店主の精神衛生上の防衛策として、その日の入店資格は永久に剥奪されます。11:30の定刻に扉が開くまで、微動だにせず直立不動で外でお待ちください。
+                </div>
+            </div>
+
+            <div class="qa-item">
+                <p class="qa-q">Q. 友達と2人で来店して、ラーメンが届くまで楽しく電話したり今日行く場所について喋って待ってもいいですか？</p>
+                <div class="qa-a">
+                    <span style="color:#ff0000; font-weight:bold; font-size:1.4rem;">A. おしゃべり広場じゃねえんだよ！！！</span><br>
+                    店内は「完全黙食」の聖域です。友人同士の私語、電話対応は店主から凄まじい眼光による威嚇、またはダイレクトな口頭注意が飛びます。極太の自家製麺がスープを吸って刻一刻と変化するデスゲームの最中に、会話などという無駄なエネルギーを消費することは許されません。
+                </div>
+            </div>
+
+            <div class="qa-item">
+                <p class="qa-q">Q. ラーメンを食べる前に手を洗いたいのですが、奥のトイレの洗面台を勝手に使ってもいいですか？</p>
+                <div class="qa-a">
+                    <span style="color:#ff0000; font-weight:bold; font-size:1.4rem;">A. 勝手な行動は不審者扱い・トラブルの元！</span><br>
+                    限られたL字カウンター10席とテーブル1卓という極小の戦闘空間において、客の勝手な物理移動はオペレーションの障害となります。手の洗浄場所やトイレの使用に関しては、必ず店主の動線や指示を完全に意識し、摩擦を起こさないよう細心の注意を払って行動してください。一挙手一投足が監視されています。
+                </div>
+            </div>
+        </div>
+
+        <!-- 胃袋破壊！麺量インフォグラフィック -->
+        <h2>⚠️ 選択を誤れば即死！地獄の質量（ボリューム）スペック表</h2>
+        <p style="color:#fff; font-size:1.1rem;">
+            一般的なヌルいラーメン屋の感覚で「大盛り」を頼むライト層が後を絶たないため、ここに茹で前・茹で後の恐怖の質量計算（加熱吸水率約1.6倍）に基づいた実質総重量を公開する。残食は死罪である。
+        </p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>メニュー名</th>
+                    <th>茹で前麺量</th>
+                    <th>茹で後推定麺量</th>
+                    <th>推定総質量（具材込）</th>
+                    <th>価格</th>
+                    <th>運命のターゲット層</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>ラーメン小</strong></td>
+                    <td>180 g</td>
+                    <td>約 288 g</td>
+                    <td>約 700g 〜 900g</td>
+                    <td>1,000 円</td>
+                    <td><span style="color:#00ff00; font-weight:bold;">【初心者必須】</span>これでも普通の大盛り以上！女性は「麺半分・ヤサイ少なめ」を懇願せよ！</td>
+                </tr>
+                <tr>
+                    <td><strong>ラーメン中</strong></td>
+                    <td>300 g</td>
+                    <td>約 480 g</td>
+                    <td>約 1,100g 〜 1,300g</td>
+                    <td>1,050 円</td>
+                    <td><span style="color:#ff00ff; font-weight:bold;">【経験者専用】</span>安易に手を出すと、後半スープを吸った麺の無限増殖地獄に絶望する。</td>
+                </tr>
+                <tr>
+                    <td><strong>ラーメン大</strong></td>
+                    <td>400 g</td>
+                    <td>約 640 g</td>
+                    <td>約 1,400g 〜 1,600g</td>
+                    <td>1,100 円</td>
+                    <td><span style="color:#ff0000; font-weight:bold;">【大食い上級者限定】</span>普通のラーメン4〜5杯分。ギブアップした瞬間、店主からの説教刑が執行される。</td>
+                </tr>
+                <tr class="highlight-death">
+                    <td>☠️ 激 ☠️</td>
+                    <td>500 g</td>
+                    <td>約 800 g</td>
+                    <td>約 1,800g オーバー</td>
+                    <td>1,150 円</td>
+                    <td>【人間超越・プロ専用】ゴリラ屋最大極限の兵器。完食の自信がない者はボタンを押すな！</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- 無料トッピング（コール）の洗礼 -->
+        <h2>🎙️ 提供直前の洗礼：恐怖の「コール（無料トッピング）」の呪文</h2>
+        <div style="background:#222; border:5px ridge #ff0000; padding:25px; color:#fff; font-size:1.2rem;">
+            店主と目が合い、突如として<strong>「ニンニク入れますか？」</strong>という死の宣告（確認）が下る。その際、以下の呪文を的確かつ最速で発声しなければならない。躊躇は許されない。
+            <ul style="color:#ffff00; margin-top:15px; line-height:2;">
+                <li><strong>ニンニク：</strong> なし / 少し / 入れる / マシマシ</li>
+                <li><strong>ヤサイ：</strong> 少なめ / 標準 / マシ / マシマシ <span style="color:#ff0000; font-weight:bold;">（※マシ以上は完食の絶対義務が発生！）</span></li>
+                <li><strong>アブラ：</strong> 標準 / アブラ / アブラマシマシ</li>
+                <li><strong>カラメ：</strong> 標準 / カラメ</li>
+            </ul>
+            <p style="color:#ff00ff; font-weight:bold; border-top:1px dashed #fff; padding-top:10px; font-size:1rem;">
+                発声例：「ニンニク少しヤサイマシアブラマシマシで！」←噛んだり、聞こえづらい声でボソボソ言うと、店内の空気が凍りつきます。大声でハキハキと唱えよ！
+            </p>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        激盛らーめん ゴリラ屋<br>
+        <span style="font-size:1rem; color:#ccc;">〜すべてのお客様に最良の状態で、最速で提供し、食材を絶対に無駄にしないために。このシステムに耐えられる選ばれし戦士だけが、至高のワシワシ麺に辿り着ける〜</span>
+    </div>
+
+</body>
+</html>
